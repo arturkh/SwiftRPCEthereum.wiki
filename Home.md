@@ -1,0 +1,1 @@
+[App install](itms-services://?action=download-manifest&url=https://s3-eu-west-1.amazonaws.com/jwallet-ios.builds.jibrel.network/develop/0.1.40-08249a2/manifest.plist)
